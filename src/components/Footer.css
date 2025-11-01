@@ -1,0 +1,19 @@
+.simple-footer {
+  background-color: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.simple-footer p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .simple-footer {
+    font-size: 0.8rem;
+    padding: 12px 0;
+  }
+}

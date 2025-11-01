@@ -1,0 +1,104 @@
+
+.d-hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: auto;
+    background-position: center;
+    background-size: cover; 
+   
+}
+.d-overlay{
+ backdrop-filter: blur(20px);
+ height: inherit;padding: 20px 0px;
+}
+.d-tag h1{
+     color: var(--bg);
+}
+.movie-logo{
+    display: flex;
+    margin: 2px auto;
+    border-radius: 10px;box-shadow: 0 8px 15px red,
+            0 0 5px var(--bg1);
+            transition: all 0.3s ease;
+}
+.back{
+  
+    padding: 8px 32px;
+    color: #fff;
+    background-color: var(--bg);
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+.back-link{
+      margin: 20px;
+}
+.d-detail{
+    padding: 1em 0em;
+}
+p{
+    width: 70%;
+    margin: 2px auto;
+}
+/* -------------------------------
+   Responsive Media Queries
+--------------------------------*/
+
+@media (max-width: 1024px) {
+  .movie-logo {
+    width: 250px;
+  }
+  .d-tag h1 {
+    font-size: 1.8rem;
+  }
+  p {
+    width: 80%;
+  }
+}
+
+@media (max-width: 768px) {
+  .d-hero {
+    padding: 15px;
+  }
+
+  .movie-logo {
+    width: 220px;
+  }
+
+  .d-tag h1 {
+    font-size: 1.5rem;
+  }
+
+  .back {
+    font-size: 16px;
+    padding: 6px 24px;
+  }
+
+  p {
+    width: 90%;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .movie-logo {
+    width: 180px;
+  }
+
+  .d-tag h1 {
+    font-size: 1.3rem;
+  }
+
+  .back {
+    font-size: 14px;
+    padding: 6px 20px;
+  }
+
+  p {
+    width: 95%;
+    font-size: 0.85rem;
+  }
+}
